@@ -36,18 +36,17 @@
       align-items: center;
       justify-content: center;
       gap: 8px;
-      background: rgba(255, 255, 255, 0.14);
-      border: 1px solid rgba(255, 255, 255, 0.24);
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.25);
       border-radius: 999px;
-      padding: 5px 12px 5px 7px;
+      padding: 6px 14px 6px 8px;
       margin-bottom: 18px;
       font-size: 11.5px;
       font-weight: 600;
+      line-height: 1.25;
       color: #ffffff;
       max-width: 100%;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
+      text-align: left;
     }
 
     .avatars-stack {
@@ -57,8 +56,8 @@
     }
 
     .avatars-stack img {
-      width: 20px;
-      height: 20px;
+      width: 22px;
+      height: 22px;
       border-radius: 50%;
       object-fit: cover;
       border: 1.5px solid #e96a4b;
@@ -82,9 +81,9 @@
     }
 
     .subtitle {
-      font-size: clamp(14px, 4vw, 15.5px);
+      font-size: clamp(13.5px, 3.8vw, 15px);
       line-height: 1.4;
-      color: rgba(255, 255, 255, 0.94);
+      color: rgba(255, 255, 255, 0.95);
       margin-bottom: 22px;
       padding: 0 6px;
       overflow-wrap: break-word;
@@ -117,7 +116,7 @@
     .trust-lines {
       font-size: 12px;
       line-height: 1.45;
-      color: rgba(255, 255, 255, 0.88);
+      color: rgba(255, 255, 255, 0.9);
       margin-bottom: 24px;
       padding: 0 6px;
     }
@@ -138,7 +137,7 @@
       background: #121b20;
       border-radius: 28px;
       overflow: hidden;
-      height: 410px;
+      height: 430px;
       display: flex;
       flex-direction: column;
       text-align: left;
@@ -221,7 +220,7 @@
 
     @keyframes chatScroll {
       0% { transform: translateY(0); }
-      100% { transform: translateY(-42%); }
+      100% { transform: translateY(-38%); }
     }
 
     .msg-bubble {
@@ -237,8 +236,9 @@
 
     .msg-img {
       width: 100%;
-      height: 125px;
+      height: 175px;
       object-fit: cover;
+      object-position: top;
       border-radius: 7px;
       margin-bottom: 6px;
       display: block;
@@ -246,10 +246,11 @@
     }
 
     .msg-title {
-      font-weight: 700;
+      font-weight: 800;
       font-size: 11px;
-      margin-bottom: 3px;
-      color: #e9edef;
+      margin-bottom: 2px;
+      color: #ffffff;
+      text-transform: uppercase;
     }
 
     .old-price {
@@ -259,22 +260,21 @@
     }
 
     .new-price {
-      color: #53bdeb;
+      color: #ffffff;
       font-weight: 800;
       font-size: 11.5px;
     }
 
     .coupon-tag {
-      color: #ffd166;
-      font-weight: 700;
+      color: #e9edef;
+      font-size: 10.5px;
       margin-top: 2px;
     }
 
     .link-line {
       color: #53bdeb;
       font-size: 10.5px;
-      margin-top: 4px;
-      word-break: break-all;
+      margin-top: 3px;
     }
 
     .wa-footer {
@@ -339,19 +339,19 @@
           <span class="date-pill">Hoje</span>
           <div class="wa-stream">
             <div class="msg-bubble">
-              <img class="msg-img" src="photo_4956532082704322425_y.jpg" alt="Oferta em destaque" />
-              <div class="msg-title">Achado em destaque no grupo</div>
-              <div><span class="old-price">De R$ 79,90</span> <span class="new-price">por R$ 34,90</span></div>
+              <img class="msg-img" src="photo_4956532082704322474_x.jpg" alt="Vestido Infantil Longo Lilás" />
+              <div class="msg-title">👗 VESTIDO INFANTIL LONGO LILÁS</div>
+              <div><span class="old-price">De R$ 139,90</span> <span class="new-price">por R$ 69,90</span></div>
               <div class="coupon-tag">Cupom ativo na loja oficial</div>
-              <div class="link-line">Entre no grupo para ver o link</div>
+              <div class="link-line">👉 Link direto no grupo</div>
             </div>
 
             <div class="msg-bubble">
-              <img class="msg-img" src="photo_4956532082704322425_y.jpg" alt="Oferta selecionada" />
-              <div class="msg-title">Seleção diária de ofertas</div>
-              <div><span class="old-price">De R$ 119,00</span> <span class="new-price">por R$ 54,90</span></div>
-              <div class="coupon-tag">Promoções com estoque limitado</div>
-              <div class="link-line">Shopee, Amazon, ML e TikTok Shop</div>
+              <img class="msg-img" src="photo_4956532082704322475_x.jpg" alt="Vestido Infantil Longo Vinho/Bordô" />
+              <div class="msg-title">👗 VESTIDO INFANTIL LONGO VINHO/BORDÔ</div>
+              <div><span class="old-price">De R$ 149,90</span> <span class="new-price">por R$ 74,90</span></div>
+              <div class="coupon-tag">Estoque promocional verificado</div>
+              <div class="link-line">👉 Link direto no grupo</div>
             </div>
           </div>
         </div>
