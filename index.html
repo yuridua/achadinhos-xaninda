@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html <img class="avatar" src="logo.png" alt="Achadinhos da Xaninda" />
+<html lang="pt-BR">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Achadinhos da Xaninda - Acesso Exclusivo</title>
+  <title>Achadinhos da Xaninda - Grupo VIP</title>
 
   <!-- SE FOR USAR PIXEL DO META, COLE O SCRIPT DO PIXEL AQUI -->
 
@@ -16,179 +16,133 @@
     }
 
     body {
-      background: #f8f6f4;
-      color: #222;
+      background: #f5f5f5;
+      color: #1c1c1c;
       display: flex;
-      flex-direction: column;
-      align-items: center;
+      justify-content: center;
       min-height: 100vh;
-      padding: 16px;
+      padding: 20px 16px;
     }
 
-    .card-top {
-      background: linear-gradient(180deg, #ff5722, #ff7043);
-      color: #fff;
+    .container {
       width: 100%;
-      max-width: 420px;
-      border-radius: 16px;
-      overflow: hidden;
+      max-width: 440px;
+      background: #ffffff;
+      border-radius: 18px;
+      padding: 28px 20px;
       text-align: center;
-      box-shadow: 0 8px 20px rgba(255, 87, 34, 0.22);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+      align-self: center;
     }
 
-    .top-bar {
-      background: rgba(0, 0, 0, 0.12);
-      font-size: 12px;
-      font-weight: 700;
-      padding: 8px;
-      letter-spacing: 0.5px;
-    }
-
-    .card-body {
-      padding: 24px 20px 28px;
+    .avatar-group {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 14px;
     }
 
     .avatar {
-      width: 104px;
-      height: 104px;
+      width: 78px;
+      height: 78px;
       border-radius: 50%;
       object-fit: cover;
-      border: 3px solid rgba(255, 255, 255, 0.5);
-      margin-bottom: 14px;
+      border: 3px solid #ff5722;
       background: #fff;
-    }
-
-    h1 {
-      font-size: 22px;
-      font-weight: 800;
-      margin-bottom: 10px;
-    }
-
-    .subtitle {
-      font-size: 14px;
-      line-height: 1.45;
-      opacity: 0.96;
     }
 
     .social-proof {
-      margin-top: 22px;
-      font-size: 14px;
-      font-weight: 800;
-      color: #111;
-      text-align: center;
-    }
-
-    .spots {
-      margin-top: 12px;
-      font-size: 18px;
-      font-weight: 800;
-      text-align: center;
-    }
-
-    .spots span {
-      color: #ff5722;
-      font-size: 22px;
-    }
-
-    .spinner {
-      width: 48px;
-      height: 48px;
-      border: 4px solid #fde2d8;
-      border-top-color: #ff5722;
-      border-radius: 50%;
-      animation: spin 0.9s linear infinite;
-      margin: 22px auto 14px;
-    }
-
-    @keyframes spin {
-      to { transform: rotate(360deg); }
-    }
-
-    .loading-text {
-      font-size: 16px;
+      font-size: 13px;
+      font-weight: 700;
       color: #444;
-      font-weight: 500;
-      margin-bottom: 22px;
-      text-align: center;
+      margin-bottom: 18px;
     }
 
-    .benefit-card {
-      background: #fff;
-      width: 100%;
-      max-width: 420px;
-      border-radius: 14px;
-      padding: 18px 20px;
-      text-align: center;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+    .headline {
+      font-size: 26px;
+      font-weight: 900;
+      line-height: 1.15;
+      text-transform: uppercase;
+      color: #111;
       margin-bottom: 12px;
     }
 
-    .benefit-card h2 {
-      font-size: 16px;
-      margin: 6px 0 4px;
+    .headline span {
+      color: #ff5722;
     }
 
-    .benefit-card p {
-      font-size: 13px;
-      color: #666;
-      line-height: 1.4;
+    .subtitle {
+      font-size: 15px;
+      line-height: 1.45;
+      color: #4a4a4a;
+      margin-bottom: 24px;
     }
 
     .cta-btn {
-      display: inline-block;
-      margin-top: 8px;
+      display: block;
+      width: 100%;
       background: #25d366;
-      color: #fff;
-      font-weight: 700;
-      font-size: 14px;
-      padding: 12px 20px;
-      border-radius: 10px;
+      color: #ffffff;
+      font-size: 17px;
+      font-weight: 800;
       text-decoration: none;
+      padding: 16px 20px;
+      border-radius: 12px;
+      box-shadow: 0 6px 16px rgba(37, 211, 102, 0.32);
+      transition: transform 0.15s ease, background 0.15s ease;
+      margin-bottom: 22px;
     }
 
-    .fallback {
-      margin-top: 10px;
-      font-size: 12px;
-      color: #777;
-      text-align: center;
+    .cta-btn:active {
+      transform: scale(0.98);
+      background: #1ebe5d;
+    }
+
+    .trust-box {
+      border-top: 1px solid #ececec;
+      padding-top: 18px;
+      font-size: 13px;
+      color: #555;
+      line-height: 1.55;
+    }
+
+    .trust-box p {
+      margin-bottom: 6px;
+    }
+
+    .trust-box strong {
+      color: #111;
     }
   </style>
 </head>
 <body>
 
-  <div class="card-top">
-    <div class="top-bar">GRUPO 100% GRATUITO E EXCLUSIVO</div>
-    <div class="card-body">
-      <!-- Coloque a imagem da logo na mesma pasta com o nome logo.png (ou troque o src por um link de imagem) -->
-      <img class="avatar" src="logo.png" alt="Achadinhos da Xaninda" />
-      <h1>Achadinhos da Xaninda</h1>
-      <p class="subtitle">Melhores ofertas, cupons e achados virais na Shopee, Amazon, Mercado Livre e TikTok Shop!</p>
+  <main class="container">
+    <div class="avatar-group">
+      <img class="avatar" src="photo_4956532082704322425_y.jpg" alt="Achadinhos da Xaninda" />
     </div>
-  </div>
 
-  <p class="social-proof">OFERTAS SELECIONADAS TODOS OS DIAS ⤵️</p>
-  <p class="spots"><span>27</span> VAGAS RESTANTES</p>
+    <p class="social-proof">Ofertas, cupons e achados todos os dias</p>
 
-  <div class="spinner"></div>
-  <p class="loading-text">Preparando seu acesso exclusivo...</p>
+    <h1 class="headline">OFERTAS PARA O SEU DIA A <span>DIA!</span></h1>
 
-  <div class="benefit-card">
-    <div style="font-size: 26px;">🛍️</div>
-    <h2>Links seguros e ofertas relâmpago</h2>
-    <p>Promoções com estoque limitado e cupons selecionados antes de acabarem.</p>
-    <a id="btn-whatsapp" class="cta-btn" href="https://chat.whatsapp.com/GrwYrqyGQ7YGs2TiVkgTj5?s=cl&p=i&iam=2">Entrar no grupo agora</a>
-  </div>
+    <p class="subtitle">
+      Promoções selecionadas de <strong>Shopee, Amazon, Mercado Livre e TikTok Shop</strong> direto no seu WhatsApp.
+    </p>
 
-  <p class="fallback">Se não abrir automaticamente, toque no botão verde acima.</p>
+    <a
+      class="cta-btn"
+      href="https://chat.whatsapp.com/GrwYrqyGQ7YGs2TiVkgTj5?s=cl&p=i&iam=2"
+    >
+      Entrar no Grupo VIP
+    </a>
 
-  <script>
-    const linkWhatsApp = "https://chat.whatsapp.com/GrwYrqyGQ7YGs2TiVkgTj5?s=cl&p=i&iam=2";
-    document.getElementById("btn-whatsapp").href = linkWhatsApp;
-
-    setTimeout(function () {
-      window.location.href = linkWhatsApp;
-    }, 2500);
-  </script>
+    <div class="trust-box">
+      <p>Grupo <strong>100% GRATUITO</strong> — saia quando quiser</p>
+      <p>Divulgamos promoções somente de <strong>lojas oficiais</strong></p>
+    </div>
+  </main>
 
 </body>
 </html>
