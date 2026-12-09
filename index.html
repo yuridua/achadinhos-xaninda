@@ -22,6 +22,7 @@
       justify-content: center;
       min-height: 100vh;
       padding: 22px 16px 36px;
+      overflow-x: hidden;
     }
 
     .page {
@@ -30,25 +31,34 @@
       text-align: center;
     }
 
-    .proof-row {
+    .proof-pill {
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 8px;
-      margin-bottom: 14px;
-      font-size: 12.5px;
-      font-weight: 700;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      border-radius: 999px;
+      padding: 5px 12px 5px 7px;
+      margin-bottom: 18px;
+      font-size: 11.5px;
+      font-weight: 600;
       color: #ffffff;
+      max-width: 100%;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
 
     .avatars-stack {
       display: flex;
       align-items: center;
+      flex-shrink: 0;
     }
 
     .avatars-stack img {
-      width: 24px;
-      height: 24px;
+      width: 20px;
+      height: 20px;
       border-radius: 50%;
       object-fit: cover;
       border: 1.5px solid #e96a4b;
@@ -61,24 +71,23 @@
     }
 
     .headline {
-      font-size: 34px;
+      font-size: clamp(28px, 8vw, 35px);
       font-weight: 900;
-      line-height: 1.05;
+      line-height: 1.06;
       text-transform: uppercase;
-      letter-spacing: -0.5px;
-      color: #ffffff;
-      margin-bottom: 12px;
-    }
-
-    .headline .highlight {
-      color: #ffe082;
+      letter-spacing: -0.4px;
+      color: #ffe8a3;
+      margin-bottom: 14px;
+      overflow-wrap: break-word;
     }
 
     .subtitle {
-      font-size: 15px;
-      line-height: 1.35;
+      font-size: clamp(14px, 4vw, 15.5px);
+      line-height: 1.4;
       color: rgba(255, 255, 255, 0.94);
-      margin-bottom: 18px;
+      margin-bottom: 22px;
+      padding: 0 6px;
+      overflow-wrap: break-word;
     }
 
     .cta-btn {
@@ -86,15 +95,16 @@
       align-items: center;
       justify-content: center;
       gap: 10px;
-      background: #38d353;
+      background: #25d366;
       color: #ffffff;
       font-size: 17px;
       font-weight: 800;
       text-decoration: none;
-      padding: 15px 28px;
+      padding: 15px 32px;
       border-radius: 999px;
       box-shadow: 0 8px 18px rgba(0, 0, 0, 0.16);
       margin-bottom: 14px;
+      max-width: 100%;
     }
 
     .cta-btn svg {
@@ -107,15 +117,15 @@
     .trust-lines {
       font-size: 12px;
       line-height: 1.45;
-      color: rgba(255, 255, 255, 0.9);
-      margin-bottom: 22px;
+      color: rgba(255, 255, 255, 0.88);
+      margin-bottom: 24px;
+      padding: 0 6px;
     }
 
     .trust-lines p {
       margin-bottom: 3px;
     }
 
-    /* Moldura do telemóvel */
     .phone-frame {
       background: #111111;
       border-radius: 38px;
@@ -190,6 +200,18 @@
       position: relative;
     }
 
+    .date-pill {
+      display: block;
+      width: fit-content;
+      margin: 0 auto 8px;
+      background: #1f2c34;
+      color: #8696a0;
+      font-size: 10px;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 6px;
+    }
+
     .wa-stream {
       display: flex;
       flex-direction: column;
@@ -199,7 +221,7 @@
 
     @keyframes chatScroll {
       0% { transform: translateY(0); }
-      100% { transform: translateY(-46%); }
+      100% { transform: translateY(-42%); }
     }
 
     .msg-bubble {
@@ -215,7 +237,7 @@
 
     .msg-img {
       width: 100%;
-      height: 105px;
+      height: 125px;
       object-fit: cover;
       border-radius: 7px;
       margin-bottom: 6px;
@@ -224,10 +246,10 @@
     }
 
     .msg-title {
-      font-weight: 800;
-      font-size: 11.5px;
+      font-weight: 700;
+      font-size: 11px;
       margin-bottom: 3px;
-      text-transform: uppercase;
+      color: #e9edef;
     }
 
     .old-price {
@@ -268,18 +290,19 @@
 <body>
 
   <main class="page">
-    <div class="proof-row">
+    <div class="proof-pill">
       <div class="avatars-stack">
         <img src="photo_4956532082704322425_y.jpg" alt="Membro 1" />
         <img src="photo_4956532082704322425_y.jpg" alt="Membro 2" />
         <img src="photo_4956532082704322425_y.jpg" alt="Membro 3" />
+        <img src="photo_4956532082704322425_y.jpg" alt="Membro 4" />
       </div>
-      <span>Ofertas e cupons todos os dias</span>
+      <span>+ de 100.000 pessoas já economizam com a gente</span>
     </div>
 
     <h1 class="headline">
       ACHADINHOS PARA<br />
-      <span class="highlight">O SEU DIA A DIA!</span>
+      O SEU DIA A DIA!
     </h1>
 
     <p class="subtitle">
@@ -313,29 +336,22 @@
         </div>
 
         <div class="wa-chat">
+          <span class="date-pill">Hoje</span>
           <div class="wa-stream">
             <div class="msg-bubble">
-              <img class="msg-img" src="photo_4956532082704322425_y.jpg" alt="Oferta 1" />
-              <div class="msg-title">ACHADO EM DESTAQUE HOJE</div>
-              <div><span class="old-price">De R$ 79</span> <span class="new-price">por R$ 34</span></div>
+              <img class="msg-img" src="photo_4956532082704322425_y.jpg" alt="Oferta em destaque" />
+              <div class="msg-title">Achado em destaque no grupo</div>
+              <div><span class="old-price">De R$ 79,90</span> <span class="new-price">por R$ 34,90</span></div>
               <div class="coupon-tag">Cupom ativo na loja oficial</div>
-              <div class="link-line">Acesso direto no grupo VIP</div>
+              <div class="link-line">Entre no grupo para ver o link</div>
             </div>
 
             <div class="msg-bubble">
-              <img class="msg-img" src="photo_4956532082704322425_y.jpg" alt="Oferta 2" />
-              <div class="msg-title">PROMOÇÃO POR TEMPO LIMITADO</div>
-              <div><span class="old-price">De R$ 129</span> <span class="new-price">por R$ 59</span></div>
-              <div class="coupon-tag">Estoque promocional selecionado</div>
+              <img class="msg-img" src="photo_4956532082704322425_y.jpg" alt="Oferta selecionada" />
+              <div class="msg-title">Seleção diária de ofertas</div>
+              <div><span class="old-price">De R$ 119,00</span> <span class="new-price">por R$ 54,90</span></div>
+              <div class="coupon-tag">Promoções com estoque limitado</div>
               <div class="link-line">Shopee, Amazon, ML e TikTok Shop</div>
-            </div>
-
-            <div class="msg-bubble">
-              <img class="msg-img" src="photo_4956532082704322425_y.jpg" alt="Oferta 3" />
-              <div class="msg-title">ACHADOS DO DIA A DIA</div>
-              <div><span class="new-price">A partir de R$ 19,90</span></div>
-              <div class="coupon-tag">Links seguros verificados</div>
-              <div class="link-line">Entre para receber em primeira mão</div>
             </div>
           </div>
         </div>
